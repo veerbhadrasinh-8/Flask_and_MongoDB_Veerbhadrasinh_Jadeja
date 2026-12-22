@@ -27,8 +27,6 @@ A real form submission was inserted into MongoDB Atlas and read back. Browser sc
 
 ## GitHub
 
-Publication pending explicit approval of included evidence. The URL below is planned and is not yet live.
-
 https://github.com/veerbhadrasinh-8/Flask_and_MongoDB_Veerbhadrasinh_Jadeja
 
 ## Credentials
