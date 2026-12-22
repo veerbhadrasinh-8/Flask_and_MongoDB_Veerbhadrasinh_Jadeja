@@ -1,0 +1,14 @@
+$ python -m pytest tests -q
+....                                                                     [100%]
+4 passed in 0.31s
+
+Live browser verification
+127.0.0.1 - - [22/Dec/2026 19:59:18] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 19:59:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [22/Dec/2026 19:59:18] "GET /api HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 19:59:19] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 19:59:20] "[32mPOST / HTTP/1.1[0m" 303 -
+127.0.0.1 - - [22/Dec/2026 19:59:20] "GET /success HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 19:59:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 19:59:21] "[35m[1mPOST / HTTP/1.1[0m" 503 -
+PASS: API, real Atlas insert, success redirect, stored document, same-page error; 5 screenshots captured.
